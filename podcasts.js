@@ -232,7 +232,8 @@ const episodes = [
         duration: "15 min",
         description: "Financial lessons drawn from National Lampoon's Christmas Vacation, with Cousin Eddie as the ultimate example of what not to do with money during the holidays.",
         cocktail: "The Burnt Toupee",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Cautionary-Gospel-of-Cousin-Eddie-e3c0pbl",
+        page: "episode-cousin-eddie.html"
     },
     {
         season: 1,
@@ -242,7 +243,8 @@ const episodes = [
         duration: "30 min",
         description: "An analysis of how 1980s excess imagery parallels modern social media comparison culture and how aspirational lifestyles influence spending and financial psychology.",
         cocktail: "The Mojito",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Miami-Vice-and-the-Price-of-the-Fantasy-e3c0otk",
+        page: "episode-miami-vice-fantasy.html"
     },
     {
         season: 1,
@@ -252,7 +254,8 @@ const episodes = [
         duration: "25 min",
         description: "A deep dive into seasonal spending, Black Friday psychology, gift-giving, and the relationship between holiday joy and the broader economy.",
         cocktail: "The Sid - Eggnog Deluxe",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Economics-of-Christmas-e3bav7f",
+        page: "episode-economics-of-christmas.html"
     },
     {
         season: 1,
@@ -262,7 +265,8 @@ const episodes = [
         duration: "34 min",
         description: "The final home-buying episode covers what happens after closing: maintenance, paperwork, mortgage management, property taxes, repairs, and building equity.",
         cocktail: "La Belle Demenage",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Home-Buying-Series-The-Home-is-yours--Now-What--Episode-4-e38r2b2",
+        page: "episode-home-is-yours.html"
     },
     {
         season: 1,
@@ -272,7 +276,8 @@ const episodes = [
         duration: "25 min",
         description: "Jennifer and Julie examine the history and economic implications of Daylight Saving Time and ask why we still change our clocks.",
         cocktail: "The Arbitrary Nature of Time",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Daylight-Savings-Conundrum-Continues---Lets-Drink-e3a1p9q",
+        page: "episode-daylight-saving-time.html"
     },
     {
         season: 1,
@@ -282,7 +287,8 @@ const episodes = [
         duration: "55 min",
         description: "Special guest Charles Runnels from Compass Real Estate joins the conversation about house hunting, negotiation, inspections, contracts, escrow, and the emotional journey of finding a home.",
         cocktail: "The Negotiator",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Home-Buying-Series-Finding-your-Home-Episode-3-e38qv3i",
+        page: "episode-home-buying-finding-home.html"
     },
     {
         season: 1,
@@ -292,7 +298,8 @@ const episodes = [
         duration: "17 min",
         description: "A topical exploration of the Federal Reserve, how it works, and how Fed decisions affect mortgages, savings, interest rates, and personal finances.",
         cocktail: "None",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Special-Edition-The-Federal-Reserve--You-e38r5vk",
+        page: "episode-federal-reserve-and-you.html"
     },
     {
         season: 1,
@@ -302,7 +309,8 @@ const episodes = [
         duration: "27 min",
         description: "A look at the role of real estate agents, changing commission structures, what to look for in representation, and why a good agent matters.",
         cocktail: "The Open House Spritz",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Home-Buying-Series-Finding-your-Agent-Episode-2-e37tjt4",
+        page: "episode-home-buying-agent.html"
     },
     {
         season: 1,
@@ -311,8 +319,9 @@ const episodes = [
         date: "Sep 5, 2025",
         duration: "39 min",
         description: "The kickoff to the home-buying series covers the emotional and financial questions to answer before deciding whether you're actually ready to buy.",
-        cocktail: "None",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        cocktail: "The French 75",
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Home-Buying-Series-Are-you-Ready--Episode-1-e35pt8i",
+        page: "episode-home-buying-ready.html"
     },
     {
         season: 1,
@@ -321,8 +330,9 @@ const episodes = [
         date: "Aug 22, 2025",
         duration: "21 min",
         description: "The final investing installment covers risk tolerance, volatility, and strategies for managing investment risk over time.",
-        cocktail: "None",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        cocktail: "The Risk Pool",
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Investing-Series-Risky-Business-Episode-3-e35pscr",
+        page: "episode-investing-risky-business.html"
     },
     {
         season: 1,
@@ -331,8 +341,9 @@ const episodes = [
         date: "Aug 8, 2025",
         duration: "21 min",
         description: "Jennifer and Julie demystify bonds, fixed income, and how bonds can fit into an investment or retirement portfolio.",
-        cocktail: "None",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        cocktail: "Bond-Style Vodka Martini",
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Investing-Series-Bond--not-James-Bond-Episode-2-e35prrf",
+        page: "episode-investing-bonds.html"
     },
     {
         season: 1,
@@ -342,7 +353,8 @@ const episodes = [
         duration: "31 min",
         description: "Stock-market fundamentals explained with historical context and an accessible look at what stocks are and how markets work.",
         cocktail: "East India Gimlet",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Investing-Series-Take-Stock-in-This----Episode-1-e33ev5s",
+        page: "episode-investing-take-stock.html"
     },
     {
         season: 1,
@@ -351,9 +363,21 @@ const episodes = [
         date: "Jul 11, 2025",
         duration: "30 min",
         description: "An exploration of credit history, credit scores, debt traps, and when borrowing can help or hurt your finances.",
-        cocktail: "None",
-        listen: "https://open.spotify.com/show/38ZOTHwMXiRPQtSWMQK1oE"
-    }
+        cocktail: "The Blackcard Margarita",
+        listen: "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Credit-Friend-or-Foe-e3310g1",
+        page: "episode-credit-friend-or-foe.html"
+    },
+    {"season": 1, "episode": 11, "title": "Tiny Habits, Big Wallet: The Genius Way to Money Well", "date": "Jun 27, 2025", "duration": "24 min", "description": "If building good money habits feels like climbing a financial mountain in flip-flops—this episode is for you. Jennifer and Julie dig into the science of habits and how to make saving, budgeting, and spending smarter…", "cocktail": "The Monk’s Habit", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Tiny-Habits--Big-Wallet-The-Genius-Way-to-Money-Well-e330vqo", "page": "episode-tiny-habits-big-wallet.html"},
+    {"season": 1, "episode": 10, "title": "It's Closing Time", "date": "Jun 13, 2025", "duration": "19 min", "description": "Ready to sign on the dotted line—but not sure what any of it means? Jennifer and Julie demystify the closing process in real estate, breaking down what actually happens at the finish line of home buying. From power of…", "cocktail": "The Closing Argument", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Its-Closing-Time-e330vca", "page": "episode-closing-time.html"},
+    {"season": 1, "episode": 9, "title": "The Currency", "date": "May 30, 2025", "duration": "43 min", "description": "From cowrie shells to crypto, join Jennifer and Julie as they trace the wild ride of currency —how it started, how it works, and why trust is the real backbone of your bank account. They unpack the difference between…", "cocktail": "The Greenback", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Currency-e330uum", "page": "episode-history-of-currency.html"},
+    {"season": 1, "episode": 8, "title": "Predicting a Recession - with a side of Tequila", "date": "May 23, 2025", "duration": "41 min", "description": "In this episode of Money Well Studio , hosts Julie and Jennifer take listeners on a guided tour through one of the most talked-about economic indicators: the inverted yield curve . What does it mean when short-term…", "cocktail": "The Tequila Sunrise", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Predicting-a-Recession---with-a-side-of-Tequila-e32chjo", "page": "episode-predicting-recession.html"},
+    {"season": 1, "episode": 7, "title": "Cents & Sensibility: With a Budget built to Last", "date": "May 9, 2025", "duration": "41 min", "description": "✨ Episode Summary: In this episode, Jennifer and Julie tackle one of the most underrated but life-changing money moves: budgeting! Whether you're rocking a steady paycheck, riding the waves of variable income, or just…", "cocktail": "Nick & Nora Dry Gin Martini", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Cents--Sensibility-With-a-Budget-built-to-Last-e321s90", "page": "episode-cents-and-sensibility-budget.html"},
+    {"season": 1, "episode": 6, "title": "Now here's something of Interest.....", "date": "May 2, 2025", "duration": "33 min", "description": "In this episode, we dive deep into the surprisingly fascinating world of interest ! We explore its ancient roots, the different ways it's been embraced (or banned) by cultures throughout history, and how it shows up in…", "cocktail": "Battle of Toro", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Now-heres-something-of-Interest-e321rp3", "page": "episode-history-of-interest.html"},
+    {"season": 1, "episode": 5, "title": "Investing in Your Children's Future with UTMA Accounts", "date": "Apr 18, 2025", "duration": "12 min", "description": "🎙️ Episode Title: Investing in Your Children's Future with UTMA Accounts 🍹 Drink Pairing: Milk Punch Ingredients: § 4 oz bourbon § 3 oz Cognac § 2 oz crème de cacao § 1.5 oz Jamaican rum § 16 oz half-and-half § 8 oz…", "cocktail": "Milk Punch", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Investing-in-Your-Childrens-Future-with-UTMA-Accounts-e31fqac", "page": "episode-utma-accounts.html"},
+    {"season": 1, "episode": 4, "title": "A Good College Try (And affording it via a 529 Plan)", "date": "Apr 11, 2025", "duration": "22 min", "description": "🎙️ Episode: “A Good College Try: The 529 Breakdown” College costs got you sweating like it’s finals week? In this lively episode, Julie and Jennifer mix a little nostalgia with some serious financial know-how. From…", "cocktail": "Bud Light & Jell-O Shots", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/A-Good-College-Try-And-affording-it-via-a-529-Plan-e31b2ss", "page": "episode-college-529-plan.html"},
+    {"season": 1, "episode": 3, "title": "Nothing Bad Happens when Women have more Money: Part 2", "date": "Apr 4, 2025", "duration": "33 min", "description": "🎙️ Episode Summary In this powerful and punchy two-part episode, Jennifer and Julie pull back the curtain on the financial lives of women—where we’ve been, where we’re going, and what it takes to build true financial…", "cocktail": "The Wonder Woman", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Nothing-Bad-Happens-when-Women-have-more-Money-Part-2-e30g7h0", "page": "episode-women-more-money-part-2.html"},
+    {"season": 1, "episode": 2, "title": "Nothing Bad Happens when Women have more Money: Part 1", "date": "Mar 28, 2025", "duration": "12 min", "description": "🎙️ Episode Summary In this powerful and punchy two-part episode, Jennifer and Julie pull back the curtain on the financial lives of women—where we’ve been, where we’re going, and what it takes to build true financial…", "cocktail": "Widow’s Kiss and Wonder Woman", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Nothing-Bad-Happens-when-Women-have-more-Money-Part-1-e30g6b9", "page": "episode-women-more-money-part-1.html"},
+    {"season": 1, "episode": 1, "title": "Credit Score and Cocktails: A Fun Approach to Finance", "date": "Mar 22, 2025", "duration": "18 min", "description": "Cocktails and Credit: A Fun Approach to Finance In this episode of Money Well Studio, hosts Jennifer and Julie explore the intricacies of credit scores while enjoying a themed credit score cocktail. They discuss what a…", "cocktail": "The Credit Score Cocktail", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/Credit-Score-and-Cocktails-A-Fun-Approach-to-Finance-e30fv50", "page": "episode-credit-score-cocktails.html"}
 ];
 
 document.addEventListener('DOMContentLoaded', function() {

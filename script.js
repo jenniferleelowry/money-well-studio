@@ -293,6 +293,7 @@ const cocktails = [
     {
         id: 19,
         name: "The Burnt Toupee",
+        page: "episode-cousin-eddie.html",
         episode: "Season 1 • Episode 24: The Cautionary Gospel of Cousin Eddie",
         preview: "A theatrical hot chocolate cocktail inspired by Christmas Vacation.",
         ingredients: [
@@ -308,6 +309,7 @@ const cocktails = [
     {
         id: 20,
         name: "The Mojito",
+        page: "episode-miami-vice-fantasy.html",
         episode: "Season 1 • Episode 23: Miami Vice and the Price of the Fantasy",
         preview: "The Cuban classic for a pastel-soaked conversation about image, luxury and comparison.",
         ingredients: [
@@ -340,6 +342,7 @@ const cocktails = [
     {
         id: 22,
         name: "La Belle Demenage",
+        page: "episode-home-is-yours.html",
         episode: "Season 1 • Episode 21: The Home Buying Series — The Home Is Yours! Now What?",
         preview: "Gin, lime and elderflower to toast the beautiful move.",
         ingredients: [
@@ -354,6 +357,7 @@ const cocktails = [
     {
         id: 23,
         name: "The Arbitrary Nature of Time",
+        page: "episode-daylight-saving-time.html",
         episode: "Season 1 • Episode 20: The Daylight Savings Conundrum Continues",
         preview: "Rye, maraschino and Cointreau for the annual ritual of questioning why our clocks are doing this.",
         ingredients: [
@@ -369,6 +373,7 @@ const cocktails = [
     {
         id: 24,
         name: "The Negotiator",
+        page: "episode-home-buying-finding-home.html",
         episode: "Season 1 • Episode 19: The Home Buying Series — Finding Your Home",
         preview: "A Manhattan-style drink for the art of offers, inspections and getting to yes.",
         ingredients: [
@@ -382,6 +387,7 @@ const cocktails = [
     {
         id: 25,
         name: "The Open House Spritz",
+        page: "episode-home-buying-agent.html",
         episode: "Season 1 • Episode 17: The Home Buying Series — Finding Your Agent",
         preview: "Aperol, elderflower and Prosecco for the episode about finding the person who will guide the deal.",
         ingredients: [
@@ -397,6 +403,7 @@ const cocktails = [
     {
         id: 26,
         name: "East India Gimlet",
+        page: "episode-investing-take-stock.html",
         episode: "Season 1 • Episode 13: The Investing Series — Take Stock in This",
         preview: "A Dishoom-inspired gin gimlet with lime, dill and celery bitters.",
         ingredients: [
@@ -411,6 +418,7 @@ const cocktails = [
     },
     {
         id: 27,
+        page: "episode-predicting-recession.html",
         name: "The Tequila Sunrise",
         episode: "Season 1: Predicting a Recession — with a Side of Tequila",
         preview: "A sunny drink with a dramatic gradient, just like the signals economists try to read before a downturn.",
@@ -426,6 +434,7 @@ const cocktails = [
     },
     {
         id: 28,
+        page: "episode-history-of-currency.html",
         name: "The Greenback",
         episode: "Season 1: The Currency",
         preview: "A bright green-blue vodka drink for a history of what makes money money.",
@@ -441,6 +450,7 @@ const cocktails = [
     },
     {
         id: 29,
+        page: "episode-cents-and-sensibility-budget.html",
         name: "Nick & Nora Dry Gin Martini",
         episode: "Season 1: Cents & Sensibility — With a Budget Built to Last",
         preview: "A crisp dry martini for an episode about giving every dollar a job.",
@@ -454,6 +464,7 @@ const cocktails = [
     },
     {
         id: 30,
+        page: "episode-history-of-interest.html",
         name: "Battle of Toro",
         episode: "Season 1: Now Here’s Something of Interest…",
         preview: "A bold Texas red wine pairing for a tour through the strange history of interest.",
@@ -465,6 +476,7 @@ const cocktails = [
     },
     {
         id: 31,
+        page: "episode-utma-accounts.html",
         name: "Milk Punch",
         episode: "Season 1: Investing in Your Children’s Future with UTMA Accounts",
         preview: "A rich bourbon-and-cognac milk punch for a conversation about putting money to work for kids.",
@@ -483,6 +495,7 @@ const cocktails = [
     },
     {
         id: 32,
+        page: "episode-credit-score-cocktails.html",
         name: "The Credit Score Cocktail",
         episode: "Season 1: Credit Score and Cocktails",
         preview: "Gin, pomegranate, egg white and cava — dressed in green for a conversation about your financial reputation.",
@@ -497,7 +510,16 @@ const cocktails = [
             "Green herb garnish",
         ],
         story: "A foamy, celebratory drink for the very unglamorous but important subject of credit scores."
-    }
+    },
+    {"id": 33, "name": "The Monk’s Habit", "episode": "Season 1 • Episode 11: Tiny Habits, Big Wallet: The Genius Way to Money Well", "preview": "White rum, orange liqueur, hazelnut and pineapple.", "ingredients": ["1.5 oz light white rum", "0.5 oz Cointreau", "1 oz hazelnut liqueur", "3 oz pineapple juice", "0.25 oz grenadine", "Orange slice and ice"], "story": "Find the full preparation and episode notes at the link below.", "page": "episode-tiny-habits-big-wallet.html"},
+    {"id": 34, "name": "The Closing Argument", "episode": "Season 1 • Episode 10: It's Closing Time", "preview": "A mezcal variation on the Last Word.", "ingredients": ["0.75 oz mezcal", "0.75 oz green Chartreuse", "0.75 oz maraschino liqueur", "0.75 oz fresh lime juice", "Lime twist"], "story": "Find the full preparation and episode notes at the link below.", "page": "episode-closing-time.html"},
+    {"id": 35, "name": "Bud Light & Jell-O Shots", "episode": "Season 1 • Episode 4: A Good College Try (And affording it via a 529 Plan)", "preview": "A college-days throwback for the 529 conversation.", "ingredients": ["Bud Light", "1 box Jell-O", "1 cup boiling water", "½ cup cold water", "½ cup vodka", "Shot cups"], "story": "Find the full preparation and episode notes at the link below.", "page": "episode-college-529-plan.html"},
+    {"id": 36, "name": "The Wonder Woman", "episode": "Season 1 • Episode 3: Nothing Bad Happens when Women have more Money: Part 2", "preview": "Bourbon, sweet vermouth and Campari with a golden rim.", "ingredients": ["1.5 oz bourbon", "¾ oz sweet vermouth", "1 oz Campari", "Ice", "Gold sugar", "Lemon twist"], "story": "Find the full preparation and episode notes at the link below.", "page": "episode-women-more-money-part-2.html"},
+    {"id": 37, "name": "Widow’s Kiss", "episode": "Season 1 • Episode 2: Nothing Bad Happens when Women have more Money: Part 1", "preview": "Apple brandy, herbal liqueurs and bitters.", "ingredients": ["1½ oz apple brandy", "¾ oz yellow Chartreuse", "¾ oz Bénédictine", "2 dashes Angostura bitters"], "story": "Find the full preparation and episode notes at the link below.", "page": "episode-women-more-money-part-1.html"},
+    {"id": 38, "name": "The French 75", "episode": "Season 1 • Episode 16: The Home Buying Series: Are you Ready? (Episode 1)", "preview": "A drink pairing from the Money Well Studio archive.", "ingredients": ["1 oz gin", "½ oz fresh lemon juice", "2 oz Champagne", "Simple syrup (amount not specified in the episode notes)", "Lemon twist"], "story": "Find the complete episode notes and preparation details at the link below.", "page": "episode-home-buying-ready.html"},
+    {"id": 39, "name": "The Risk Pool", "episode": "Season 1 • Episode 15: The Investing Series: Risky Business (Episode 3)", "preview": "A drink pairing from the Money Well Studio archive.", "ingredients": ["2 oz Old Tom gin", "¼ oz crème de violette", "¾ oz simple syrup", "¾ oz lime juice", "½ oz grapefruit juice"], "story": "Find the complete episode notes and preparation details at the link below.", "page": "episode-investing-risky-business.html"},
+    {"id": 40, "name": "Bond-Style Vodka Martini", "episode": "Season 1 • Episode 14: The Investing Series: Bond, not James Bond (Episode 2)", "preview": "A drink pairing from the Money Well Studio archive.", "ingredients": ["2½ oz vodka", "½ oz dry vermouth", "Ice", "Lemon twist or olive"], "story": "Find the complete episode notes and preparation details at the link below.", "page": "episode-investing-bonds.html"},
+    {"id": 41, "name": "The Blackcard Margarita", "episode": "Season 1 • Episode 12: Credit: Friend or Foe?", "preview": "A drink pairing from the Money Well Studio archive.", "ingredients": ["Black salt or Tajín", "2 oz tequila", "1 oz orange liqueur", "1½ oz fresh lime juice", "Optional activated charcoal; see episode notes"], "story": "Find the complete episode notes and preparation details at the link below.", "page": "episode-credit-friend-or-foe.html"}
 ];
 
 document.addEventListener('DOMContentLoaded', function() {
