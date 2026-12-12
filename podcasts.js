@@ -1,5 +1,6 @@
 // Podcast episodes data from Money Well Studio
 const episodes = [
+    {"title": "For Richer or Poorer: The Psychology of Money and Marriage", "date": "Dec 7, 2026", "duration": "35 min", "description": "Jennifer and Julie welcome psychologist Dr. Fabianna Laby to explore money, marriage, childhood influences and how couples can approach financial disagreements with curiosity.", "cocktail": "A Classic Glass of Red Wine", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/For-Richer-or-Poorer-The-Psychology-of-Money-and-Marriage-e3tciuj", "page": "episode-money-marriage-dr-fabi.html"},
 {"season": 2, "episode": 24, "title": "$28,000 for Health Insurance…And We Still Have to Pay?", "date": "Nov 23, 2026", "duration": "32 min", "description": "Jennifer and Julie follow the money through American healthcare: employer-sponsored insurance, high-deductible plans, women’s healthcare costs and open enrollment. Cocktail of the episode: Hot Toddy.", "cocktail": "Hot Toddy", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/28-000-for-Health-InsuranceAnd-We-Still-Have-to-Pay-e3srdke", "page": "episode-health-insurance-healthcare-costs.html"},
 {"season": 2, "episode": 23, "title": "The Guilt Trip: Why We’re Tipping Everyone for Everything", "date": "Nov 9, 2026", "duration": "44 min", "description": "Julie Black and Jennifer Lowry explore the history, psychology and economics of tipping, from digital tip screens and tip fatigue to workers’ pay and tipping abroad. Cocktail of the episode: Feeling Tipsy.", "cocktail": "Feeling Tipsy", "listen": "https://podcasters.spotify.com/pod/show/moneywellstudio/episodes/The-Guilt-Trip-Why-Were-Tipping-Everyone-for-Everything-e3s184v", "page": "episode-tipping-guilt-trip.html"},
 {"season": 2, "episode": 22, "title": "Back to School, on My Own Dime: Grad School Without the Ramen Budget — With Special Guest Alex Black", "date": "Oct 26, 2026", "duration": "24 min", "description": "Alex Black joins Jennifer and Julie to discuss paying for graduate school, student loans, budgeting beyond tuition and bringing work experience to an MBA. Paired with Alex’s Orange-Splash Margarita.", "cocktail": "Alex’s Orange-Splash Margarita", "listen": "https://open.spotify.com/episode/4VTlCmqY2q9LcwlOkE9fyb", "page": "episode-grad-school-alex-black.html"},
@@ -436,7 +437,7 @@ function createEpisodeCard(episode) {
         : episode.title;
 
     card.innerHTML = `
-        <div class="episode-number">Season ${episode.season} • Episode ${episode.episode}</div>
+        <div class="episode-number">${episode.season && episode.episode ? `Season ${episode.season} • Episode ${episode.episode}` : "Latest episode"}</div>
         <h4>${titleMarkup}</h4>
         <div class="episode-meta">
             <span class="episode-date">${episode.date}</span>

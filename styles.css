@@ -2019,3 +2019,8 @@ footer a:hover {
         font-size: 1.55rem;
     }
 }
+
+/* Latest guest feature */
+.latest-fabi-feature { display: flex; gap: 1.5rem; align-items: center; }
+.latest-guest-portrait { width: 140px; height: 140px; flex: 0 0 140px; border-radius: 50%; object-fit: cover; object-position: 50% 34%; }
+@media (max-width: 600px) { .latest-fabi-feature { flex-direction: column; align-items: flex-start; } .latest-guest-portrait { width: 108px; height: 108px; flex-basis: 108px; } }
